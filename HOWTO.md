@@ -1,1 +1,0 @@
-These are some receipts on how to achieve different formattings with the template. These pages are written based on request and Issues I have received from template's users.
